@@ -1,5 +1,7 @@
 # PmagPy apps
 
+**Not yet running. Placeholder for now.**
+
 **<https://pmagpy.github.io/apps/>** runs PmagPy's applications in the browser. Nothing is installed, and files are not sent to a server: Python runs on the visitor's computer.
 
 - **Convert** (`/apps/convert/`): laboratory measurement files to [MagIC](https://earthref.org/MagIC) tables, with site and location metadata, validation and a file for upload to MagIC.
